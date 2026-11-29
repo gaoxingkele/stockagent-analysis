@@ -56,3 +56,4 @@ eval_bundle*.tar.gz
 
 # S20-Pure: rebuildable feature cache (scripts/analyze_s20_pure_r04_direction.py)
 output/experiments/s20_pure_20260928/feat_cache_bps5000.parquet
+output/rebuilt_main/
